@@ -11,6 +11,10 @@ This is part of the "Working with Generative AI" learning series. The idea is si
 | [system-prompts](system-prompts/) | Role-based system prompts: drop one in and the model takes on a consistent persona and standard |
 | [project-files](project-files/) | Project-context doc templates: the "what an AI needs to know about me and this project" document |
 | [github-context](github-context/) | How to structure a repo so AI tools can actually navigate it |
+| [skills](skills/) | Reusable, named instruction sets you invoke instead of re-explaining a task every time |
+| [agents](agents/) | Templates for defining reusable agents and subagents - role, scope, tools, guardrails, handoff |
+| [automations](automations/) | Recipes for wiring AI into automated workflows, no-code and code, with human checkpoints |
+| [schedules](schedules/) | Patterns for scheduled and recurring AI work that runs on a timer without you |
 
 ## Where these go
 
